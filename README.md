@@ -23,7 +23,7 @@ Play: [SPACE-SURVIVOR](https://space-survivor-4c65b.web.app)
 
 - JavaScript
 - Phaser
-- HTML5
+- HTML
 - CSS3
 - Vite
 
